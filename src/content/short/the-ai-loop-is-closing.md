@@ -4,7 +4,7 @@ title: "The AI Loop Is Closing"
 description: "Within a few years, AI will probably be able to improve itself without us. Here is why I think so, and what both excites and worries me about it."
 ---
 
-**I consider it a privilege to have found the science of machine learning early in life.** I first immersed myself in neural networks, human decision making, and optimization more than 25 years ago, and I have been obsessed with these topics ever since. But now that it really works, I feel more conflicted than I ever expected.
+**I consider it a privilege to have found the science of machine learning early in life.** I first immersed myself in neural networks, human decision making, and optimization more than 25 years ago, and I have been obsessed with these topics ever since. But now that it really works, I feel more conflicted than I expected.
 
 <p><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="/images/closing-the-ai-loop/reor.png" />
