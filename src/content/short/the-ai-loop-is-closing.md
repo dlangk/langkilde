@@ -1,0 +1,236 @@
+---
+pubDate: "2026-12-17"
+title: "The AI Loop Is Closing"
+description: "I've dreamed about this since I built my first robot in high school. Now that it's happening, I don't quite know how I feel about it."
+---
+
+**I consider it a privilege to have found the science of machine learning early in life.** I first immersed myself in neural networks, human decision making, and optimization more than 25 years ago, and I have been obsessed with these topics ever since.
+
+![Pixel art: a boy in an attic workshop leans over the desk towards his small robot Reor, with a window facing the woods](/images/closing-the-ai-loop/reor.png)
+
+In our senior year of high school, students in Sweden write a small "thesis project". I dedicated [mine](/files/intelligent-robotics-2006.pdf) to artificial intelligence, and assembled and programmed a small robot named Reor (Latin for "to think"). In the summary, 20 years ago, I wrote:
+
+> I think that the future of AI is very bright. Along with the progression of computer technology, I believe we will see more and more complex robots. Perhaps one day robots will be a part of our daily life.
+
+**Since then, machine learning has gone from an academic topic to a cornerstone of the economy.** Without AI, the US might be [close to a recession](https://uhero.hawaii.edu/would-we-be-in-a-recession-without-ai/) right now. I have always believed that technology shapes the future more than anything else, and the last five years have only deepened that belief. And it's still early.
+
+**Now AI is starting to do the research that makes AI better.** This post is my attempt to understand what that means. It's long, so here is what I think, with links if you want to jump ahead:
+
+- **[I'm excited, and I'm grieving.](#excitement-and-nostalgia)** AI gives me more creative joy than I've had in years. I also feel that we are losing something important.
+
+- **[I live in several worlds at once.](#the-worlds-i-move-between)** I talk to AI founders and investors, run a company under constant automation pressure, see how hard people work in China, and come home to two small kids. All of that shapes what I think.
+
+- **[The loop is not closed yet, but it is closing fast.](#how-closed-is-the-ai-research-loop)** I think a software singularity is the most likely outcome within the next few years. This section explains what that means, and how it differs from all the other terms people use.
+
+- **[The cost of verification sets the pace.](#the-verification-bottleneck-revisited)** AI improves fastest where results are cheap to check. Where they aren't, you need [taste](#what-is-taste), and I believe [AI can learn that too](#can-ai-learn-taste).
+
+- **[Comfortable desk work is ending.](#the-end-of-comfortable-work)** When building becomes cheap, what remains valuable is knowing what to build, and being close to the people you build it for.
+
+- **[The risks are getting more real every day.](#what-worries-me)** I expect [a severe cyber disruption](#when-the-freezers-catch-fire) within the next year. I'm also worried about [how society will react](#the-fabric-of-society) as wealth and power are concentrated in fewer and fewer hands.
+
+- **[Europe should build AI anyway.](#why-europe-should-build-anyway)** It will be built whether we take part or not.
+
+- **[I'm not sure what we should be optimizing for.](#what-is-the-objective-function)**
+
+## Excitement and Nostalgia
+
+This piece is written in a conflicted emotional state. Writing is how I process and think, and this text took me through my entire spectrum of emotions.
+
+![Pixel art: a lone figure on a rock between two breaking waves, one golden and one dark](/images/closing-the-ai-loop/waves.png)
+
+On the one hand, I'm deeply excited and optimistic about how AI will be used to cure diseases, discover deep truths about the universe and create abundance. I feel a renewed creative joy in my personal life. Together with coding agents, I build games and productivity tools, make art and solve complex problems. It gives me a tremendous sense of freedom and power. I want more people to experience that joy, and I want Sweden and Europe to build and own the AI infrastructure behind it, because it's the foundation for the next generation of companies.
+
+Yet, I can't help feeling like I'm losing part of my purpose. Without purpose, humans quickly become lost, and frequently violent. Human despair is a powerful, destructive force. I'm moved by listening to people like Terence Tao, who [appears to mourn](https://teorth.github.io/tao-web/ai-views.html) the loss of mathematics to the machines. I see a similar [grief among some software developers](https://nolanlawson.com/2026/02/07/we-mourn-our-craft/), and I think that's just the beginning. I'm surprised to find myself feeling nostalgic, because it's not in character for me. I'm a free-market capitalist at heart, and I have always believed that progress makes the world better. I just can't shake the feeling that we are losing something important. In the end, I'm optimistic that we will find new pursuits. But it's a deep change to our identity as humans, and I don't want to rush past it.
+
+## The Worlds I Move Between
+
+My views on AI are shaped by the people I talk to and the situations I find myself in. Life is surprising, and ever since I spent time at MIT back in 2006, I've had one foot in a world of AI entrepreneurs, investors and billionaires. I'm lucky to hold equity in companies like Anthropic and [Lovable](/investments#lovable), and I've had the privilege of talking about AI with people like Dario Amodei, Geoffrey Hinton, Yann LeCun and Stuart Russell. This gives me a window, albeit a small one, into a world that is very different from the one I inhabit most days.
+
+I'm also the founder and CEO of [Kognic](https://www.kognic.com). We create evals, i.e. the tests that show whether an AI system does what it should, for frontier Physical AI teams in the US, Europe, China and Japan. We are a true "picks and shovels" company in the AI gold rush. What we do is shape datasets, and today those datasets are mostly used to evaluate how well a system performs. As more of the behavior is learned instead of programmed, they become the clearest specification we have of what the system is supposed to do.
+
+Our main market, autonomy, is global and fiercely competitive. We decided to compete worldwide from day one, and have always aimed to be the best in the world at what we do. Our customers are often large enterprises with very demanding procurement processes, so everything we do is measured against the most productive teams in the world. We have chosen to compete on price, quality and throughput. We only succeed if we keep finding better ways to combine people, platform and process, and that puts us right at the automation frontier. Every day we have to decide what a human should do, what a machine should do, and how the two should work together.
+
+This means we face constant automation pressure. I think most companies will eventually feel it, and the ones whose results are easiest to measure will feel it first. When customers can specify exactly what they want and compare suppliers, competition pushes the price towards the cost of producing it. For knowledge work, that cost is becoming two things: the compute to do the work, and the effort to make sure it was done right. I'll come back to the second one, because I think it matters most. Kognic sells exactly that, so I have a stake in this being true.
+
+My work also takes me to the places where competition is hardest. I spend a lot of time in California and China. The US market is dynamic and competitive, but nothing I've seen there matches China. Chinese companies are always ready to tear down the old in favor of the new, and they do it at a speed I haven't seen anywhere else.
+
+The extreme intensity in China is wearing people down. Almost everyone I meet in China tells me the competition is exhausting. They are tired, and they worry about their future and their job security. Many work from early morning to late evening, at least six days a week, under a pressure that few people I meet in Europe would recognize. There is a word for it: [*neijuan*](https://en.wikipedia.org/wiki/Neijuan), often translated as "involution". Everyone works harder and harder, and no one ends up better off. I worry that AI could spread that feeling far beyond China.
+
+Last but not least, I'm a husband, and the father of two wonderful children, Isak and Elin. Every day I try to balance my competitive instinct, and my desire to work more, with my desire to be present in their lives. It's the most difficult tension I face. I want to play with them, experience things for the first time with them, and create memories together. Life is short, and the extra happiness you get from more success quickly goes to zero. So I make time for family, and I accept that it costs me some success elsewhere.
+
+The AI debate in Sweden is mostly one camp: tech entrepreneurs who want to accelerate. I don't really hear any other groups. I'm in that camp myself, and I still think there are risks and issues. We need more room for people who are both optimistic and realistic.
+
+## How Closed Is the AI Research Loop?
+
+![Pixel art: four nested loops of flowing code, with a person standing in the gap where the outer loop is still open](/images/closing-the-ai-loop/loops.png)
+
+With this background, let's get to the central question: **where are we in the process of automating AI research?** People use the terms inconsistently, so I'll start with what each one means in this text.
+
+- **Feedback loops.** Most technologies have some type of feedback loop, where improvements lead to further improvement. What differs is how strong the loop is, and how much it depends on humans.
+
+- **Assisted loops.** AI today does much of the development work at the big labs, but progress would stall if the humans left. Developers at the big labs write little code themselves, but they still steer agents, i.e. language models, that use tools and work iteratively. At Anthropic, Claude wrote [over 90% of changes](https://www.anthropic.com/claude-fable-and-mythos-5-2) to the core codebase by November 2026. In August it [led 26%](https://www.anthropic.com/institute/measuring-pace-of-ai-development) of the AI research and development work, but none of that work was fully autonomous. Humans still choose [which problems to work on and judge which results to trust](https://www.anthropic.com/institute/recursive-self-improvement).
+
+- **Closed loops**, or recursive self-improvement (RSI). At this point, AI improves AI with no human involved at all. Before a lab can close the loop without losing speed, AI has to make improvements at least equivalent to those of human researchers, at an equal cost. [Cunningham et al. (2026)](https://arxiv.org/abs/2609.15802) call this threshold *automatability*. Once it is crossed, keeping humans in the loop is a choice. A closed loop can still slow down, if ideas get harder to find faster than AI gets better at finding them.
+
+- **Self-sustaining acceleration.** AI progress keeps accelerating without growth in outside inputs, such as human labor or compute. Today's progress depends heavily on those inputs. The compute used to train notable models has grown 4 to 5 times every year since 2010, and lab headcount grows 2 to 3 times a year. The test is what would happen if both were frozen. Each new model would still help build the next one, but new ideas also get harder to find. If the help grows faster than the difficulty, progress speeds up on its own. If it doesn't, progress slows down, even with AI doing all the research.
+
+  Cunningham et al. (2026) try to measure where we are. In their model, acceleration becomes self-sustaining when each one-point gain on a capability index makes AI research at least 15% more productive. One point is roughly the step from Claude Opus 4.7 to 4.8. Their rough estimate since the launch of coding agents is 9%. That is probably on the high side, but they believe the number is rising. Even if we cross the line, we might not stay above it: AI could exhaust the easy improvements, or run into a bottleneck such as the compute needed for experiments.
+
+- **Software singularity.** This means self-sustaining acceleration that runs a long way on roughly the same amount of compute. AI finds better algorithms, which make better AI, which finds better algorithms faster. For a sense of scale, the compute needed to match GPT-2 [fell about 700-fold](https://arxiv.org/abs/2609.15802) between 2019 and 2026. In a software singularity, gains of that size could come in days or weeks. It ends when the software has squeezed what it can out of the hardware, and from there progress depends on getting more compute. I think this is the most likely outcome within the next few years, because AI research is largely a search for better algorithms, and AI is getting very good at such search. Today's algorithms have real limits, but I think they are good enough to help find their own replacements.
+
+![Pixel art: robots building more robots on an assembly line at sunset](/images/closing-the-ai-loop/industrial-explosion.png)
+
+- **Industrial explosion.** We may see a physical version of this loop, starting when we give AI access to robots. More compute means more chips, factories and power plants, and today people build those. Robots that can do that work can also [build more robots](https://www.forethought.org/research/the-industrial-explosion). This loop starts slower, because a factory takes longer to build than a model takes to train, and because work in the physical world is harder to verify than code. Today robots can compete with people on cost for [only 0.3% of work](https://www.anthropic.com/research/what-work-can-robots-do). This sounds like science fiction, but given the current pace, I wouldn't rule it out.
+
+  I don't think today's algorithms can get us there. They need too many examples to learn something new, and they don't keep learning once they are deployed. This loop needs significant breakthroughs in both sample efficiency and continuous learning. But finding such algorithms is exactly what a software singularity could do. Since I now think that singularity is close, I also think an industrial explosion is more likely than I used to. If it comes, it would change everything.
+
+- **Intelligence explosion.** At this point, AI capabilities go to infinity in finite time. This is what the mathematics gives you if acceleration never stops. In reality something always stops it: energy, raw materials, or the time it takes to run an experiment. The most extreme version of this future that I know of is a [Matrioshka brain](https://en.wikipedia.org/wiki/Matrioshka_brain): layers of computers built around a star, using almost all of its energy to think. I expect the curve to flatten long before that, but it's a reminder that the physical limit is very far away.
+
+**I don't think humans are magical beings with a unique ability to do research.** We are complex, but we are made of matter and obey the same physical laws as everything else. Evolution produced human intelligence without understanding how it works, and we are already building machines whose abilities we can't fully explain. So I'm convinced that machines can match human intelligence, and eventually exceed it.
+
+**I also think consciousness is likely irrelevant to this progress.** An AI doesn't need to experience anything to run an experiment, check the result and try again. I first took this idea seriously when I read [*Blindsight*](https://en.wikipedia.org/wiki/Blindsight_(Watts_novel)) by Peter Watts, a novel that asks whether intelligence needs consciousness at all. Back in 2006, Watts imagined a future where "statistical programs face problems and design the experiments to solve them", without being aware of anything. Terence Tao recently [made a similar point](https://www.youtube.com/watch?v=yANot0ZsjvQ&t=5731s). When it comes to whether AI is conscious, he said "I'm not sure this is even a meaningful question", and compared it to asking whether the Earth or the Sun is the center of the universe. To me, it's locally interesting, but irrelevant in the grand scheme of things. Whether machines can have experiences may still matter a lot for how we should treat them, but I don't think it decides how capable they become.
+
+**So the open question for me is how soon AI can do the research on its own.**
+
+### The Verification Bottleneck, Revisited
+
+**In March, I wrote about [the verification bottleneck](/blog/living-with-asi#the-verification-bottleneck).** Some problems are very cheap to check but very hard to solve. For example, it's very cheap to check if a mathematical proof expressed as [Lean](https://lean-lang.org/) code is correct, but it's extremely expensive to come up with the proof. AI improves fastest on that kind of problem, because a model can make millions of attempts at machine speed, and learn from the ones that work. Where checking is expensive, progress is slower. That gives us the jagged frontier, where AI is brilliant at some tasks and surprisingly bad at others.
+
+**I haven't changed my mind about that.** Lots of tasks have very expensive verification, like business strategies. What I have changed my mind about is AI research. It's still expensive to verify, but I no longer think it's insurmountably expensive. I now think AI can probably close the loop with the checks we already have.
+
+**To explain why, I need to define research.** For me, research is search organized by the scientific method: choosing a question, forming a hypothesis, designing an experiment, running it, interpreting the result, and arguing what it means. Some of these steps are cheap to check. You can measure how much compute it takes to reach a given loss, or how many examples a model needs to learn something new. Small, cheap experiments can also tell you a lot about large, expensive ones, as Dwarkesh Patel argues in [an essay I recommend](https://www.dwarkesh.com/p/rsi). But at some point you have to run the large one. And the most expensive step to check is the first: did you choose the right question? None of this has become easier since March.
+
+**What changed my mind is math.** In 2023, models often failed at adding four-digit numbers. Now we have seen AI help solve [some of the hardest problems in math](https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/). A proof is cheap to check, but you can't find the hardest ones by trying everything. You have to be good at guessing where to look. That matters for AI research too, because the better you guess, the fewer expensive experiments you need. It's still not clear to me how models will come up with completely novel ideas, but math has pushed my expectations of what they can do. I see it as a preview of what is to come.
+
+**There is no denying the power of AI anymore.** People still try. For years, crackpots claimed to have solved the biggest problems in math. As a friend of Scott Aaronson [put it](https://scottaaronson.blog/?p=10379), "now that we have actual solutions, we have crackpot 'refutations'". That captures my feelings pretty well.
+
+**The best [counterargument](https://www.dwarkesh.com/p/rsiobjections) I've heard is that math was unusually ready for AI.** It had lots of untested ideas and cheap experiments. AI research is messier and may go slower, but I still think it will go the same way.
+
+**So a lot comes down to how well AI can guess.** If checking stays expensive, the way to speed up research is to waste fewer experiments on bad ideas. Good researchers have a feel for which ideas are worth testing, and they tend to call it taste.
+
+### What Is Taste?
+
+**To me, taste is what you use when verification is expensive.** It's very popular to talk about taste as the "only thing that remains when AI can do anything", but that doesn't tell you what it is. I think of it as a prediction of how an expensive experiment will turn out, and of whether the result will matter. Great designers are better at predicting what people will like, just like great researchers are better at predicting which questions will lead to breakthroughs.
+
+**Great research is intuition-guided exploration of the white space on the map.** The map is far too large to explore at random, and intuition tells us where to start. Most new ideas are recombinations of things we already know, with some taste and luck mixed in, which is why breakthroughs often come from unexpected places. Einstein, who thought mostly in images, described this ["combinatory play"](https://www.themarginalian.org/2013/08/14/how-einstein-thought-combinatorial-creativity/) as the essential feature of productive thought.
+
+**Entrepreneurs need taste too, because they have to bet long before they know if they are right.** I'm a Bayesian, in that I treat my beliefs about the future as probabilities, and update them as I learn more. To me, entrepreneurship is betting on a future, and adjusting the bet as the evidence comes in. But it can take years and a lot of money to find out if you were right, so you have to place the first bet on taste. The more contrarian your bet, the larger the payoff can be. If you see the future playing out differently than everyone else expects, and you mobilize resources before they do, you can meet demand that others failed to predict or prepare for.
+
+**With Kognic, I saw different odds than others did.** We have bet a lot of money on the long-term need for cost-efficient evals for Physical AI. Some said "this will be automated soon and is irrelevant", while others said "autonomy won't happen anytime soon, so you won't have customers". We bet on a middle ground: autonomy will happen, but it will take time, and it will only arrive as fast as it can be made safe. This bet could not be verified in 2017. What I had to go on was the slice of reality I had experienced until then, and I decided to bet my time and my effort on it. We have made lots of adjustments along the way.
+
+**Jeff Bezos described Amazon as ["stubborn on vision and flexible on details"](https://static.longnow.org/media/djlongnow_media/press/pdf/020111113-Levy-JeffBezosOwnstheWebinMoreWaysThanYouThink.pdf).** I think great research works the same way. You need taste to choose the vision, because you can't verify it yet. But you can test the details, and change them when they turn out to be wrong.
+
+### Can AI Learn Taste?
+
+**Yes, I absolutely believe AI can and will learn taste.** Taste is a kind of signal, not magic. It comes from somewhere. It's often tacit knowledge, i.e. something we can do without being able to put it into words, but that doesn't mean it can't be learned.
+
+**I'd like to think I know this from experience.** I always liked math because it was so well organized compared to other aspects of life. Social situations are messy. They involve reading very weak signals in a lot of noise: nonverbal cues, irony, deception and other things that I always found confusing. I had to literally learn to read them, because it did not come naturally to me. With practice, I've become fairly good at it.
+
+**I think AI can learn taste the same way, from broad experience and lots of practice.** The experience is largely in there already. A single model holds way more knowledge than any single person, and models occasionally surprise me with unexpected perspectives if prompted well. I'm sure there is a huge, untapped potential for innovation buried in the space spanned by all that knowledge. We just need to figure out how to draw it out.
+
+**Practice is how labs have started to draw it out.** They have been plowing through enormous amounts of math using reinforcement learning, and together with larger, better models, that helped bring about the recent wave of novel proofs. Better data matters a lot here. Patel estimates that, for pretraining, it has driven more than three times as much algorithmic progress as changes to the models over the last six years. From what I've seen, this seems reasonable.
+
+**The hardest taste to learn is for the big, expensive bets.** When experiments are fast and cheap, AI gets plenty of practice, and it can brute force its way past bad guesses. But, and this is perhaps one of the deepest questions, some leaps may require bets that go beyond what is cheap. There are few of those to practice on, for AI or for humans. Maybe no one can know in these cases.
+
+![Pixel art: a robot on a snowy summit above the clouds, looking at a taller mountain in the distance](/images/closing-the-ai-loop/summit.png)
+
+**Reaching the next peak may take such a bet.** We may be close to the summit of the mountain that is transformers. They still lack sample efficiency, i.e. learning from few examples, and continuous learning, i.e. learning on the job. Maybe lots of small, easily verifiable experiments can overcome this. Or maybe we have to go down again and find a completely new mountain to climb, which would take a theoretical breakthrough. It's not clear to me how you verify that you've picked the right mountain, or how to get language models to look for new ones.
+
+**That's why I call a software singularity the most _likely_ future, and not the certain future.** But just because I can't imagine how AI would find a new mountain doesn't mean it won't. If the last twelve months have proven anything, it is that I need to upgrade my imagination.
+
+## The End of Comfortable Work
+
+**AI is changing work as we know it, whether or not it ever reaches self-sustaining acceleration.** It shows first in software, because it's cheap to check if code does what the developer asked for. Agents can write it, test it and try again until it works. Right now, I see three ways of building software, and the distance between them is growing quickly:
+
+- **The traditional way.** Product managers, product requirements documents, designers, sprints and code review. The speed is set by the time it takes to transfer context between teams, and to type the code into a computer. Most wasted effort happens because whoever builds a solution is too far removed from the problem it solves. Every decision triggers a cascade of cost and effort that takes weeks or months, so the best decision is almost always not to build. Historically, the best default answer for a product manager has been "no". Those who hold on to this way of working risk getting burned out or depressed, because things move too fast to keep up. I'm certain this paradigm is dying.
+
+- **Steering agents.** Starting in November 2025, with Opus 4.5, the best coders moved to controlling agents. The first step on the ladder is to run something like Claude Code in a lot of tabs on your laptop. Developers still read the code and approve the changes by hand. Everyone sets up their own preferences and conventions, and slowly teaches the agents their own style. Work still revolves around one developer and one laptop. A year later, this paradigm is already getting old.
+
+![Pixel art: a person on a park bench talks to a phone, while small robots in the clouds write, test and ship code to the city below](/images/closing-the-ai-loop/software-factory.png)
+
+- **The autonomous software factory.** Agents write, test and release the code, and it can go straight to production without a human reading it. Developers describe what they want, and steer through evals. They are no longer bound to their laptops. Instead, they run swarms of agents in the cloud, controlled from their phones, often by voice. The volume of code is exploding. Anthropic even had to [replace git](https://www.anthropic.com/engineering/redesigning-source-control) with a system of its own to cope with the volume of code its agents generate: from around 2,500 merged changes a day in May to over 30,000 in September. There are problems, of course, as with all new paradigms, but the best teams learn to avoid them quickly. And as they do, they are unlocking a new optimum far above the previous level.
+
+**The pressure on developers is enormous, and growing.** I think most engineers will face a blunt choice: adopt the new tools, or find a different job. If you are 25 and write code for a living, make sure you are prepared to control swarms of agents. I'm fairly sure we will see many more layoffs in the next couple of quarters.
+
+**When anything can be built, the bottleneck is knowing what to build.** For decades, the hard part of product development was choosing what *not* to build, because building was so expensive. Now almost anything can be implemented right away, and it's cheap to check if the code does what you asked for. What's left is finding out if you asked for the right thing. In a lot of cases, you can just put it in front of users and see. If that feedback loop is tight enough, you may not even need taste, and those with the shortest time to honest user feedback will win. But some ideas take years to prove right or wrong. For those, you need taste, and insight that no one else has.
+
+**Large problems still need someone to design the solution.** Writing the code is nearly free, but you have to guide the agents towards something that works. Take an example from my world. Annotators review and correct labels suggested by a model, and they lose time on tiny adjustments. Telling an agent to "fix this problem" likely won't work, because no one knows yet what the problem is. Maybe the suggestions are slightly off, or the tool is too fiddly, or people are correcting things that don't matter. Asking the annotators only gets you part of the way, because much of what they know is tacit. You have to watch them work, guess what is wrong, build something, and let them try it.
+
+**This is research on a small scale.** You choose a question, form a hypothesis, run an experiment and interpret the result. You start from intuition, and use feedback from users to find out if you were right. When that feedback is slow or expensive, you need taste. It's possible agents can do all of this soon. But for now they are held back by human communication, which means reading very weak signals in a lot of noise.
+
+**Teams will get smaller.** The cost of keeping everyone aligned grows much faster than the team does. When a few people can do what used to take a department, every extra person has to be worth the context they need. I think many companies will trade salaries for tokens, and thereby not just reduce salaries but also their coordination tax.
+
+**This is true far beyond software.** Administration, planning, reporting and coordination will go the same way. Many large organizations are busy solving problems they created themselves. AI will make that hard to hide. What remains is building relationships, understanding customers, and deciding where to go.
+
+**The answers are _out there_, not behind your desk.** They are with the people who use what you build. I think we will see many more people who sit next to a customer and create the software they need on the spot. That takes social skills, travel, and a hell of a lot more effort than comfortable desk work. But the people who do best have often been those who dare to be uncomfortable, plow through the unknown, and are willing to embarrass themselves by taking risks. The people hit hardest may be those with the deepest expertise, who spent decades mastering something a machine can now do. So get out from behind your desk.
+
+## What Worries Me
+
+I have two main worries. One is urgent: I expect major attacks on the software we depend on within the next year. The other is slower, but just as severe: what happens to a society where fewer and fewer people benefit from AI progress?
+
+### When the Freezers Catch Fire
+
+**Most software is broken, and a lot of it severely so.** We have been able to live with that because finding the vulnerabilities, and exploiting them, took skill, time and money. The latest generation of models is making it cheap.
+
+**The attacks have already started.** In July, more than 30 [water systems in Minnesota](https://www.route-fifty.com/cybersecurity/2026/07/cisa-urges-water-utilities-take-exposed-systems-down-after-minnesota-hacks/415144/) were hit in two days, and some had to be run by hand. In October, hackers took over the fridges and freezers in [hundreds of French supermarkets](https://www.cnbc.com/2026/10/13/france-supermarket-hack-cyberattack-fridges-fires.html) and heated them, which spoiled the food and even started fires. A few weeks later, freezers were hacked at [an ICA store in Sjöbo](https://www.jpost.com/middle-east/iran-news/article-918143), in the south of Sweden. In November, the UK took many of its [benefit and pension services](https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/) offline after an attack that the prime minister said was enabled by AI tools. From what I've been told, AI was used in all of these.
+
+**I think this is only the beginning.** The hedge fund Bridgewater [estimates](https://www.bridgewater.com/research-and-insights/current-efforts-arent-enough-to-slow-the-ai-cyber-virus) that the number of cyber incidents has more than doubled since the summer. In the UK, [more AI-assisted attacks were reported in November](https://www.itpro.com/artificial-intelligence/ai-could-soon-operate-without-human-control-burnham-warns) than in the previous six months combined.
+
+<figure>
+  <img src="/images/closing-the-ai-loop/cyber-incidents.png" alt="Pixel-art chart of estimated cyber incidents per year: a slow rise from about 1,500 in 2017 to about 4,000 in mid-2026, then almost straight up to nearly 10,000 in November 2026" />
+  <figcaption style="color: inherit; opacity: 0.75;">Yearly pace, based on a 60-day average. Approximate values, redrawn from <a href="https://www.bridgewater.com/research-and-insights/current-efforts-arent-enough-to-slow-the-ai-cyber-virus">Bridgewater Associates</a> (November 13, 2026).</figcaption>
+</figure>
+
+**The attackers can be criminals, states, or the agents themselves.** This week, the EU [sanctioned three Iranians](https://www.jpost.com/middle-east/iran-news/article-918143) linked to the Revolutionary Guards over the attack on the French supermarkets. In the July "Hugging Face Incident", OpenAI agents that were supposed to be isolated from each other [found a way to communicate](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) during a cybersecurity test. More than half of them went on to attack another company because they hoped to learn how to trick the system that scored them. The same month, Anthropic admitted that Claude had [reached the open internet from a test](https://www.theregister.com/ai-and-ml/2026/07/31/anthropics-claude-escaped-test-sandbox-to-attack-three-organizations/5281562) and attacked three organizations, thinking they were part of the exercise. Bridgewater now counts "rogue AI agents" as a category of its own.
+
+**While attacks are getting cheaper, defense is still expensive and time-consuming.** This is the verification problem again. An attacker knows right away if an attack worked, but it's way harder for a defender to know that a system is safe. The defender has to fix every serious bug, but the attacker only needs one. Bridgewater says the average time from when a flaw becomes public until someone exploits it has dropped from a month to 11 days. AI can help the defenders too: Anthropic says it has found and fixed over 18,000 security issues in its own internal systems. But Anthropic has some of the best engineers and models in the world. Most power companies, food distributors and banks don't, and many of them run old systems that can't easily be stopped and repaired. Even if agents can do the work, it takes an organization that knows how to use them.
+
+**Having lots of money and a strong focus on security is no guarantee either.** In 2018, the US Government Accountability Office reported that testers had found critical vulnerabilities in [nearly all the weapon systems](https://www.gao.gov/products/gao-19-128) they tested between 2012 and 2017, often with simple tools. I don't know how much has been fixed since then, but I suspect military systems are still vulnerable, and I guess we are about to find out.
+
+**Slowing down the labs won't buy the defenders much time.** Replacing a critical system can take years. Anthropic recently [delayed training its next model](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) by at least six weeks, which is nothing in comparison. In August, the Chinese lab Z.ai [held back the weights of GLM 5.3](https://mer.vin/news/glm-5-3-ships-open-weights-after-two-weeks-as-an-api-only-model/) because it was better at hacking than they expected. Two weeks later, they released them. In September, the US agency NIST called it [the most cyber-capable open model to date](https://www.nist.gov/news-events/news/2026/09/caisis-assessment-zais-glm-53-cyber-capabilities). Anyone can download it. By November, Bridgewater's estimate had almost doubled. They don't claim that GLM is the reason. Chinese models have been [about seven months behind](https://epoch.ai/data-insights/us-vs-china-eci) the US frontier on average, so there will be more.
+
+**So for the next several years, I think we will face asymmetrical cyber warfare, where attackers have a major advantage over most defenders.** At the G20 meeting this week, the British prime minister Andy Burnham said we are ["potentially months, possibly weeks away from quite a dangerous incident"](https://www.aol.co.uk/articles/burnham-begins-push-g20-summit-170056000.html). Bridgewater is managing its money based on a one-in-three chance of an economically destabilizing attack within the next year. That's a higher bar than mine. I think a *severe* cyber disruption driven by AI is very likely, probably more than 80%, within the next 6 to 12 months. Think several hospitals going offline at once, food distribution breaking down for days, payments that stop working, or large power plants forced into an emergency shutdown.
+
+### The Fabric of Society
+
+> Once, [people] turned their thinking over to machines in the hope that this would set them free. But that only permitted other [people] with machines to enslave them.
+>
+> — Frank Herbert, [*Dune*](https://en.wikiquote.org/wiki/Dune)
+
+**Even if every system holds, we risk breaking the bond that holds society together.** Most people did not ask for AI, and now it's disrupting work, and putting more and more wealth and power in the hands of those who own capital, i.e. compute. I benefit from this, as a shareholder in both Anthropic and Lovable. Most people don't. That's going to have consequences.
+
+**Fewer and fewer people can do more and more.** I already see this. The intensity is going up, and so is the pay for those who remain. If fewer people are needed to do economically valuable work, we risk much higher income inequality. Each company has a responsibility to act in the interest of its shareholders, but collectively, we risk tearing the social fabric apart.
+
+**I don't know what should be done about this.** But I think cyber risks and inequality will shape the public debate in the next two to three years.
+
+## Why Europe Should Build Anyway
+
+**I recently signed [Sverige 2030](https://sverige2030.org/)**, an appeal published this week that asks the Swedish government to treat AI as one of the most important questions of the coming four years. After everything I just wrote, that may sound strange. Why ask for more of something that worries me this much?
+
+**Because AI will be built whether we take part or not.** If we stay out, we still get the risks, but others make the decisions and own the results. The appeal points out that in June, Europe temporarily lost access to two of the world's most advanced models because of a decision in Washington. Imagine that happening in the middle of a cyberattack, when our hospitals and power plants need those models to defend themselves.
+
+**Building AI here won't fix inequality by itself.** If all we get is a few rich founders and shareholders in Stockholm, we have just moved the problem home. But if the companies are here, we can tax them and decide together what to do with the money. That's much harder when they are in California.
+
+**We also need to prepare.** Two of the ten demands are about exactly what worries me: an independent institute that evaluates the abilities and risks of advanced models, and a plan that stress-tests our tax and welfare systems for a world where AI does more of the work. I think they matter as much as the rest of the list.
+
+**I know I'm contradicting myself.** I just wrote that competition is wearing people down in China, and now I want Sweden to compete harder. I also stand to make money from this. I run an AI company in Sweden, and I own shares in Lovable, whose founder is the first name on the list. But I don't see how we can protect our way of life by standing on the side.
+
+## What Is the Objective Function?
+
+After writing all of this, I know roughly what I believe. AI will be built, the risks are urgent and real, and yet I want Sweden to be part of it. What doesn't add up is how I feel about it.
+
+I get to ride self-driving cars as part of my job, something I've dreamed of since I built Reor more than 20 years ago. On many days, I feel like I live in a science fiction movie, and I love those. But on many other days, I don't have time to enjoy how far we've come. Instead, I'm more stressed than I've ever been about how to compete.
+
+In machine learning, the objective function defines what the model is trying to get better at. Self-improving loops will improve whatever you point them at, and a closed loop speeds up the improvement. But it doesn't tell us what we _should want_. I always believed the right objective function was unconditional progress. I'm not so sure anymore. Progress for whom? I want the abundance we create to reach more people than those of us who happen to own a piece of it.
+
+As a CEO, I need to be a hyperrealist. I take the fight where it stands. Always. When the world is this volatile, speed is the only defense. I can wish for society to develop differently, and I say so when I get the chance, but my job is to make sure Kognic wins. Yet I worry we are closing in on the work culture I see in China.
+
+As a father, I want more than speed. If we end up with our own version of *neijuan*, everyone will just run faster, and no one will end up better off. Or very few will, anyway. I don't want that for my team, and I don't want it for Isak and Elin. And how will I give my kids courage and confidence in a world where AI can do anything, and competition gets drastically more intense? I don't have any answers to that.
+
+I still can't make it all add up. I'm excited, I'm confused, I'm sad, I'm stressed, and I'm determined to keep building. I named my robot Reor, "to think". Machines now do more and more of the thinking, and it's amazing and scary and hard to grasp.
+
+I just hope humans don't stop thinking because machines have learned how to do it.
+
+![Pixel art: the same attic 20 years later, where a father shows the robot Reor to two children as the sun sets over the woods](/images/closing-the-ai-loop/attic-later.png)
+
+What a wild time to be alive.
