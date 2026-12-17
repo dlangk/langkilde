@@ -16,7 +16,7 @@ In our senior year of high school, students in Sweden write a small "thesis proj
 
 **Now AI is starting to do the research that makes AI better.** This post is my attempt to understand what that means. It's long, so here is what I think, with links if you want to jump ahead:
 
-- **[I'm excited, but I also feel a sense of loss.](#excitement-and-nostalgia)** AI gives me more creative joy than I've had in years. At the same time, I feel like I'm losing part of my purpose.
+- **[I'm excited, but I also feel a sense of loss.](#excitement-and-loss)** AI gives me more creative joy than I've had in years. At the same time, I feel like I'm losing part of my purpose.
 
 - **[I live in several worlds at once.](#the-worlds-i-move-between)** I talk to AI founders and investors, run a company under constant automation pressure, see how hard people work in China, and come home to two small kids. All of that shapes what I think.
 
@@ -32,7 +32,7 @@ In our senior year of high school, students in Sweden write a small "thesis proj
 
 - **[I'm not sure what we should be optimizing for.](#what-is-the-objective-function)** AI will get better at whatever we point it at, but it doesn't tell us what we should want. I see that differently as a CEO than as a father, and I can't make it all add up.
 
-## Excitement and Nostalgia
+## Excitement and Loss
 
 This piece is written in a conflicted emotional state. Writing is how I process and think, and this text took me through my entire spectrum of emotions.
 
