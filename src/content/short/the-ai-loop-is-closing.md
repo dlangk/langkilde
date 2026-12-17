@@ -4,9 +4,12 @@ title: "The AI Loop Is Closing"
 description: "I've dreamed about intelligent machines since I built my first robot in high school. Now they are starting to improve themselves, and I don't quite know how I feel about it."
 ---
 
-**I consider it a privilege to have found the science of machine learning early in life.** I first immersed myself in neural networks, human decision making, and optimization more than 25 years ago, and I have been obsessed with these topics ever since.
+**I consider it a privilege to have found the science of machine learning early in life.** I first immersed myself in neural networks, human decision making, and optimization more than 25 years ago, and I have been obsessed with these topics ever since. But now that it really works, I feel more conflicted than I ever expected.
 
-![Pixel art: a boy in an attic workshop leans over the desk towards his small robot Reor, with a window facing the woods](/images/closing-the-ai-loop/reor.png)
+<p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="/images/closing-the-ai-loop/reor.png" />
+  <img src="/images/closing-the-ai-loop/reor-animated.png" alt="Pixel art: a boy in an attic workshop leans over the desk towards his small robot Reor, with a window facing the woods" width="1280" height="448" />
+</picture></p>
 
 In our senior year of high school, students in Sweden write a small "thesis project". I dedicated [mine](/files/intelligent-robotics-2006.pdf) to artificial intelligence, and assembled and programmed a small robot named Reor (Latin for "to think"). In the summary, 20 years ago, I wrote:
 
@@ -36,7 +39,10 @@ In our senior year of high school, students in Sweden write a small "thesis proj
 
 This piece is written in a conflicted emotional state. Writing is how I process and think, and this text took me through my entire spectrum of emotions.
 
-![Pixel art: a lone figure on a rock between two breaking waves, one golden and one dark](/images/closing-the-ai-loop/waves.png)
+<p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="/images/closing-the-ai-loop/waves.png" />
+  <img src="/images/closing-the-ai-loop/waves-animated.png" alt="Pixel art: a lone figure on a rock between two breaking waves, one golden and one dark" width="1280" height="448" />
+</picture></p>
 
 On the one hand, I'm deeply excited and optimistic about how AI will be used to cure diseases, discover deep truths about the universe and create abundance. I feel a renewed creative joy in my personal life. Together with coding agents, I build games and productivity tools, make art and solve complex problems. It gives me a tremendous sense of freedom and power. I want more people to experience that joy, and I want Sweden and Europe to build and own the AI infrastructure behind it, because it's the foundation for the next generation of companies.
 
@@ -62,7 +68,10 @@ The AI debate in Sweden is mostly one camp: tech entrepreneurs who want to accel
 
 ## How Closed Is the AI Research Loop?
 
-![Pixel art: four nested loops of flowing code, with a person standing in the gap where the outer loop is still open](/images/closing-the-ai-loop/loops.png)
+<p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="/images/closing-the-ai-loop/loops.png" />
+  <img src="/images/closing-the-ai-loop/loops-animated.png" alt="Pixel art: four nested loops of flowing code, with a person standing in the gap where the outer loop is still open" width="1280" height="448" />
+</picture></p>
 
 With this background, let's get to the central question: **where are we in the process of automating AI research?** People use the terms inconsistently, so I'll start with what each one means in this text.
 
@@ -78,7 +87,10 @@ With this background, let's get to the central question: **where are we in the p
 
 - **Software singularity.** This means self-sustaining acceleration that runs a long way on roughly the same amount of compute. AI finds better algorithms, which make better AI, which finds better algorithms faster. For a sense of scale, the compute needed to match GPT-2 [fell about 700-fold](https://arxiv.org/abs/2609.15802) between 2019 and 2026. In a software singularity, gains of that size could come in days or weeks. It ends when the software has squeezed what it can out of the hardware, and from there progress depends on getting more compute. I think this is the most likely outcome within the next few years, because AI research is largely a search for better algorithms, and AI is getting very good at such search. Today's algorithms have real limits, but I think they are good enough to help find their own replacements.
 
-![Pixel art: robots building more robots on an assembly line at sunset](/images/closing-the-ai-loop/industrial-explosion.png)
+<p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="/images/closing-the-ai-loop/industrial-explosion.png" />
+  <img src="/images/closing-the-ai-loop/industrial-explosion-animated.png" alt="Pixel art: robots building more robots on an assembly line at sunset" width="1280" height="448" />
+</picture></p>
 
 - **Industrial explosion.** We may see a physical version of this loop, starting when we give AI access to robots. More compute means more chips, factories and power plants, and today people build those. Robots that can do that work can also [build more robots](https://www.forethought.org/research/the-industrial-explosion). This loop starts slower, because a factory takes longer to build than a model takes to train, and because work in the physical world is harder to verify than code. Today robots can compete with people on cost for [only 0.3% of work](https://www.anthropic.com/research/what-work-can-robots-do). This sounds like science fiction, but given the current pace, I wouldn't rule it out.
 
@@ -97,6 +109,11 @@ With this background, let's get to the central question: **where are we in the p
 **In March, I wrote about [the verification bottleneck](/blog/living-with-asi#the-verification-bottleneck).** Some problems are very cheap to check but very hard to solve. For example, it's very cheap to check if a mathematical proof expressed as [Lean](https://lean-lang.org/) code is correct, but it's extremely expensive to come up with the proof. AI improves fastest on that kind of problem, because a model can make millions of attempts at machine speed, and learn from the ones that work. Where checking is expensive, progress is slower. That gives us the jagged frontier, where AI is brilliant at some tasks and surprisingly bad at others.
 
 **I haven't changed my mind about that.** Lots of tasks have very expensive verification, like business strategies. What I have changed my mind about is AI research. It's still expensive to verify, but I no longer think it's insurmountably expensive. I now think AI can probably close the loop with the checks we already have.
+
+<p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="/images/closing-the-ai-loop/research.png" />
+  <img src="/images/closing-the-ai-loop/research-animated.png" alt="Pixel art: a scientist in a lab holds up a glowing flask, next to a small robot with a test tube and a blackboard with a falling curve and a question mark" width="1280" height="448" />
+</picture></p>
 
 **To explain why, I need to define research.** For me, research is search organized by the scientific method: choosing a question, forming a hypothesis, designing an experiment, running it, interpreting the result, and arguing what it means. Some of these steps are cheap to check. You can measure how much compute it takes to reach a given loss, or how many examples a model needs to learn something new. Small, cheap experiments can also tell you a lot about large, expensive ones, as Dwarkesh Patel argues in [an essay I recommend](https://www.dwarkesh.com/p/rsi). But at some point you have to run the large one. And the most expensive step to check is the first: did you choose the right question? None of this has become easier since March.
 
@@ -132,7 +149,10 @@ With this background, let's get to the central question: **where are we in the p
 
 **The hardest taste to learn is for the big, expensive bets.** When experiments are fast and cheap, AI gets plenty of practice, and it can brute force its way past bad guesses. But, and this is perhaps one of the deepest questions, some leaps may require bets that go beyond what is cheap. There are few of those to practice on, for AI or for humans. Maybe no one can know in these cases.
 
-![Pixel art: a robot on a snowy summit above the clouds, looking at a taller mountain in the distance](/images/closing-the-ai-loop/summit.png)
+<p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="/images/closing-the-ai-loop/summit.png" />
+  <img src="/images/closing-the-ai-loop/summit-animated.png" alt="Pixel art: a robot on a snowy summit above the clouds, looking at a taller mountain in the distance" width="1280" height="448" />
+</picture></p>
 
 **Reaching the next peak may take such a bet.** We may be close to the summit of the mountain that is transformers. They still lack sample efficiency, i.e. learning from few examples, and continuous learning, i.e. learning on the job. Maybe lots of small, easily verifiable experiments can overcome this. Or maybe we have to go down again and find a completely new mountain to climb, which would take a theoretical breakthrough. It's not clear to me how you verify that you've picked the right mountain, or how to get language models to look for new ones.
 
@@ -146,7 +166,10 @@ With this background, let's get to the central question: **where are we in the p
 
 - **Steering agents.** Starting in November 2025, with Opus 4.5, the best coders moved to controlling agents. The first step on the ladder is to run something like Claude Code in a lot of tabs on your laptop. Developers still read the code and approve the changes by hand. Everyone sets up their own preferences and conventions, and slowly teaches the agents their own style. Work still revolves around one developer and one laptop. A year later, this paradigm is already getting old.
 
-![Pixel art: a person on a park bench talks to a phone, while small robots in the clouds write, test and ship code to the city below](/images/closing-the-ai-loop/software-factory.png)
+<p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="/images/closing-the-ai-loop/software-factory.png" />
+  <img src="/images/closing-the-ai-loop/software-factory-animated.png" alt="Pixel art: a person on a park bench talks to a phone, while small robots in the clouds write, test and ship code to the city below" width="1280" height="448" />
+</picture></p>
 
 - **The autonomous software factory.** Agents write, test and release the code, and it can go straight to production without a human reading it. Developers describe what they want, and steer through evals. They are no longer bound to their laptops. Instead, they run swarms of agents in the cloud, controlled from their phones, often by voice. The volume of code is exploding. Anthropic even had to [replace git](https://www.anthropic.com/engineering/redesigning-source-control) with a system of its own to cope with the volume of code its agents generate: from around 2,500 merged changes a day in May to over 30,000 in September. There are problems, of course, as with all new paradigms, but the best teams learn to avoid them quickly. And as they do, they are unlocking a new optimum far above the previous level.
 
@@ -231,6 +254,9 @@ I still can't make it all add up. I'm excited, I'm confused, I'm sad, I'm stress
 
 I just hope humans don't stop thinking because machines have learned how to do it.
 
-![Pixel art: the same attic 20 years later, where a father shows the robot Reor to two children as the sun sets over the woods](/images/closing-the-ai-loop/attic-later.png)
+<p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="/images/closing-the-ai-loop/attic-later.png" />
+  <img src="/images/closing-the-ai-loop/attic-later-animated.png" alt="Pixel art: the same attic 20 years later, where a father shows the robot Reor to two children as the sun sets over the woods" width="1280" height="448" />
+</picture></p>
 
 What a wild time to be alive.
