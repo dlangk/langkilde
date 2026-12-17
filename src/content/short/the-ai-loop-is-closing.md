@@ -28,9 +28,9 @@ In our senior year of high school, students in Sweden write a small "thesis proj
 
 - **[The risks are getting more real every day.](#what-worries-me)** I expect [a severe cyber disruption](#when-the-freezers-catch-fire) within the next year. I'm also worried about [how society will react](#the-fabric-of-society) as wealth and power are concentrated in fewer and fewer hands.
 
-- **[Europe should build AI anyway.](#why-europe-should-build-anyway)** It will be built whether we take part or not.
+- **[Europe should build AI anyway.](#why-europe-should-build-anyway)** It will be built whether we take part or not. If we stay out, we still get the risks, but others make the decisions. I know this clashes with some of my worries, and I try to explain why I still believe it.
 
-- **[I'm not sure what we should be optimizing for.](#what-is-the-objective-function)**
+- **[I'm not sure what we should be optimizing for.](#what-is-the-objective-function)** AI will get better at whatever we point it at, but it doesn't tell us what we should want. I see that differently as a CEO than as a father, and I can't make it all add up.
 
 ## Excitement and Nostalgia
 
