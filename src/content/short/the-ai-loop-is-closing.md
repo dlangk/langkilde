@@ -25,7 +25,7 @@ In our senior year of high school, students in Sweden write a small "thesis proj
 
 - **[The loop is not closed yet, but it is closing fast.](#how-closed-is-the-ai-research-loop)** I think a software singularity is the most likely outcome within the next few years. This section explains what that means, and how it differs from the other terms people use.
 
-- **[The cost of verification sets the pace.](#the-verification-bottleneck-revisited)** AI improves fastest where results are cheap to check. Where they aren't, you need [taste](#what-is-taste), and I believe [AI can learn that too](#can-ai-learn-taste).
+- **[The cost of verification sets the pace.](#the-verification-bottleneck-revisited)** AI improves fastest where results are cheap to check. Where they aren't, you need [taste](#what-is-taste), but I believe [AI can learn that too](#can-ai-learn-taste).
 
 - **[Comfortable desk work is ending.](#the-end-of-comfortable-work)** When building becomes cheap, what remains valuable is knowing what to build, and being close to the people you build it for.
 
