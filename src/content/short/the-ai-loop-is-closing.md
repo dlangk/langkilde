@@ -1,7 +1,7 @@
 ---
 pubDate: "2026-12-17"
 title: "The AI Loop Is Closing"
-description: "I think AI will be able to improve itself without us within a few years. Here is why I think so, and what both excites and worries me about it."
+description: "Within a few years, AI will be able to improve itself without us. Here is why I think so, and what both excites and worries me about it."
 ---
 
 **I consider it a privilege to have found the science of machine learning early in life.** I first immersed myself in neural networks, human decision making, and optimization more than 25 years ago, and I have been obsessed with these topics ever since. But now that it really works, I feel more conflicted than I ever expected.
