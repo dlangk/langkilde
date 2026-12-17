@@ -64,8 +64,6 @@ The extreme intensity in China is wearing people down. Almost everyone I meet in
 
 Last but not least, I'm a husband, and the father of two wonderful children, Isak and Elin. Every day I try to balance my competitive instinct, and my desire to work more, with my desire to be present in their lives. It's the most difficult tension I face. I want to play with them, experience things for the first time with them, and create memories together. Life is short, and success has rapidly diminishing returns. The marginal cost of happiness gets so high that working more just isn't worth it. So I make time for my family, and I accept that it costs me some success.
 
-The AI debate in Sweden is mostly one camp: tech entrepreneurs who want to accelerate. I don't really hear any other groups. I'm in that camp myself, and I still think there are risks and issues. We need more room for people who are both optimistic and realistic.
-
 ## How Closed Is the AI Research Loop?
 
 <p><picture>
@@ -235,6 +233,8 @@ I have two main worries. One is urgent: I expect major attacks on the software w
 **Building AI here won't fix inequality by itself.** If all we get is a few rich founders and shareholders in Stockholm, we have just moved the problem home. But if the companies are here, we can tax them and decide together what to do with the money. That's much harder when they are in California.
 
 **We also need to prepare.** Two of the ten demands are about exactly what worries me: an independent institute that evaluates the abilities and risks of advanced models, and a plan that stress-tests our tax and welfare systems for a world where AI does more of the work. I think they matter as much as the rest of the list.
+
+**And we need a broader debate.** The AI debate in Sweden is mostly one camp: tech entrepreneurs who want to accelerate. I don't really hear any other groups. I'm in that camp myself, and I still think there are risks and issues. We need more room for people who are both optimistic and realistic.
 
 **I know I'm contradicting myself.** I just wrote that competition is wearing people down in China, and now I want Sweden to compete harder. I also stand to make money from this. I run an AI company in Sweden, and I own shares in Lovable, whose founder is the first name on the list. But I don't see how we can protect our way of life by standing on the side.
 
