@@ -7,10 +7,10 @@
 
 ## How to run
 
-The GA4 stats script lives at the project root. Always use the dedicated venv:
+The GA4 stats script lives at the root of the blog repo. Run it from there with `uv`, which needs no venv. It reads its key from `~/.config/gcloud/ga4-reader-key.json` (never commit it):
 
 ```bash
-/Users/langkilde/dev/langkilde/.venv-ga4/bin/python /Users/langkilde/dev/langkilde/ga-stats.py [OPTIONS] COMMAND
+uv run --no-project --with google-analytics-data python ga-stats.py [OPTIONS] COMMAND
 ```
 
 ## Available commands
@@ -35,17 +35,17 @@ The GA4 stats script lives at the project root. Always use the dedicated venv:
 
 **Last 48 hours overview:**
 ```bash
-.venv-ga4/bin/python ga-stats.py --start 2daysAgo overview
+uv run --no-project --with google-analytics-data python ga-stats.py --start 2daysAgo overview
 ```
 
 **Last week top pages:**
 ```bash
-.venv-ga4/bin/python ga-stats.py --start 7daysAgo pages
+uv run --no-project --with google-analytics-data python ga-stats.py --start 7daysAgo pages
 ```
 
 **Daily trend for the month:**
 ```bash
-.venv-ga4/bin/python ga-stats.py --start 30daysAgo trend
+uv run --no-project --with google-analytics-data python ga-stats.py --start 30daysAgo trend
 ```
 
 ## Presenting results
