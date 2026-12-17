@@ -1,7 +1,7 @@
 ---
 pubDate: "2026-12-17"
 title: "The AI Loop Is Closing"
-description: "I've dreamed about this since I built my first robot in high school. Now that it's happening, I don't quite know how I feel about it."
+description: "I've dreamed about intelligent machines since I built my first robot in high school. Now they are starting to improve themselves, and I don't quite know how I feel about it."
 ---
 
 **I consider it a privilege to have found the science of machine learning early in life.** I first immersed myself in neural networks, human decision making, and optimization more than 25 years ago, and I have been obsessed with these topics ever since.
