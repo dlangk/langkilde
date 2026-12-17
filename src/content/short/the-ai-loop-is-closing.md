@@ -16,7 +16,7 @@ In our senior year of high school, students in Sweden write a small "thesis proj
 
 **Now AI is starting to do the research that makes AI better.** This post is my attempt to understand what that means. It's long, so here is what I think, with links if you want to jump ahead:
 
-- **[I'm excited, and I'm grieving.](#excitement-and-nostalgia)** AI gives me more creative joy than I've had in years. I also feel that we are losing something important.
+- **[I'm excited, but I also feel a sense of loss.](#excitement-and-nostalgia)** AI gives me more creative joy than I've had in years. At the same time, I feel like I'm losing part of my purpose.
 
 - **[I live in several worlds at once.](#the-worlds-i-move-between)** I talk to AI founders and investors, run a company under constant automation pressure, see how hard people work in China, and come home to two small kids. All of that shapes what I think.
 
