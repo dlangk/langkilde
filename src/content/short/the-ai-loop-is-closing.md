@@ -17,7 +17,7 @@ In our senior year of high school, students in Sweden write a small "thesis proj
 
 **Twenty years later, intelligent machines are very much a part of our daily life.** Machine learning has gone from an academic topic to a cornerstone of the economy. Without AI, the US might be [close to a recession](https://uhero.hawaii.edu/would-we-be-in-a-recession-without-ai/) right now. I have always believed that technology shapes the future more than anything else, and the last five years have only deepened that belief. And it's still early.
 
-**Now AI is starting to do the research that makes AI better.** This post is my attempt to understand what that means. It's long, so here is what I think, with links if you want to jump ahead:
+**The most dramatic development is that AI is getting close to improving itself without us.** This post is my attempt to understand what that means. It's long, so here is what I think, with links if you want to jump ahead:
 
 - **[I'm excited, but I also feel a sense of loss.](#excitement-and-loss)** AI gives me more creative joy than I've had in years. At the same time, I feel like I'm losing part of my purpose.
 
