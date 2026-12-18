@@ -5,7 +5,7 @@
   font-family: "Newsreader";
   font-style: normal;
   font-weight: 400;
-  font-display: swap;
+  font-display: optional;
   src:
     url("/fonts/newsreader-normal-400.woff2") format("woff2"),
     url("/fonts/newsreader-normal-400.ttf") format("truetype");
@@ -15,7 +15,7 @@
   font-family: "Newsreader";
   font-style: normal;
   font-weight: 700;
-  font-display: swap;
+  font-display: optional;
   src:
     url("/fonts/newsreader-normal-700.woff2") format("woff2"),
     url("/fonts/newsreader-normal-700.ttf") format("truetype");
@@ -25,7 +25,7 @@
   font-family: "Newsreader";
   font-style: italic;
   font-weight: 400;
-  font-display: swap;
+  font-display: optional;
   src:
     url("/fonts/newsreader-italic-400.woff2") format("woff2"),
     url("/fonts/newsreader-italic-400.ttf") format("truetype");
@@ -35,7 +35,7 @@
   font-family: "Newsreader";
   font-style: italic;
   font-weight: 700;
-  font-display: swap;
+  font-display: optional;
   src:
     url("/fonts/newsreader-italic-700.woff2") format("woff2"),
     url("/fonts/newsreader-italic-700.ttf") format("truetype");
