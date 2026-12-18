@@ -249,7 +249,7 @@ I have two main worries. One is urgent: I expect major attacks on the software w
 
 ## What Is the Objective Function?
 
-After writing all of this, I think I know roughly what I believe: AI will soon be able to improve itself, the risks are urgent and real, and still, I want Sweden to be part of building our AI future. I can believe those things, and still feel conflicting emotions.
+After writing all of this, I think I know roughly what I believe: AI will soon be able to improve itself, the risks are urgent and real, and yet I want Sweden to be part of building our AI future. I can believe those things, and still feel conflicting emotions.
 
 I get to ride self-driving cars as part of my job, something I've dreamed of since I built Reor more than 20 years ago. On many days, I feel like I live in a science fiction movie, and I love it. On many other days, I don't have time to enjoy how far we've come. Instead, I'm more stressed than I've ever been about how to compete in an increasingly unpredictable and disruptive world.
 
