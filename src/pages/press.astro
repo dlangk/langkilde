@@ -1,0 +1,50 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Press">
+
+    <nav id="sidebar">
+        <a href="/">← Home</a>
+        <h1>Press</h1>
+        <ul id="toc"></ul>
+    </nav>
+
+    <main>
+        <section class="intro">
+            <h1>Press</h1>
+            <p>Interviews and articles where I'm quoted.</p>
+        </section>
+
+        <section class="investment">
+            <h2 id="svd-2026-12-18">Har ändrat sig om AI: "Oerhört nära nu"</h2>
+            <p><em>Svenska Dagbladet · Per Elinder Liljas · December 18, 2026</em></p>
+            <p>
+                On why I changed my mind about self-improving AI, the risk to critical
+                infrastructure in 2027, and the pressure AI puts on how we work.
+            </p>
+            <p>"Självförbättrande AI är oerhört nära nu, och vi är inte redo för det."</p>
+            <p>
+                <a href="/press/svd-2026-12-18-har-andrat-sig-om-ai.pdf" target="_blank">Read the article (PDF)</a>
+                ·
+                <a href="https://www.svd.se/a/lMzvLo/daniel-langkilde-varnar-ai-kan-sla-ut-elnat-och-sjukhus-2027" target="_blank">On svd.se</a>
+            </p>
+        </section>
+    </main>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const toc = document.getElementById("toc");
+            const headings = document.querySelectorAll("main h2[id]");
+
+            headings.forEach((heading) => {
+                const li = document.createElement("li");
+                const a = document.createElement("a");
+                a.href = `#${heading.id}`;
+                a.textContent = heading.textContent;
+                li.appendChild(a);
+                toc.appendChild(li);
+            });
+        });
+    </script>
+</BaseLayout>
